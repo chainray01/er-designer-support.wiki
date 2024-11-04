@@ -1,4 +1,6 @@
 # ER Designer User Guide
+![区域 1](https://github.com/user-attachments/assets/a9b60092-4895-41cd-aac7-54592da85a7c)
+
 
 ## 1. Using the Touchpad
 
