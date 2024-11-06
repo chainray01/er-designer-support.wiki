@@ -1,4 +1,4 @@
-# ER Designer User Operation Guide
+# ER Designer User Guide
 
 ![Toolbar](https://github.com/user-attachments/assets/4fa9c756-6c5a-4a15-859d-f6cf1299aa9f)
 
