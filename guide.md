@@ -15,16 +15,16 @@
 ## **2. Keyboard Shortcuts**
 
 ### 2.1 **Save Design**
-- **Command + S**: Save the current design to prevent data loss.
-- **ESC**: Cancel drawing an ER connection line or rectangle.
-- **Command + Z**: Undo the last action, restoring elements to their previous state.
+- **`Command + S`**: Save the current design to prevent data loss.
+- **`ESC`**: Cancel drawing an ER connection line or rectangle.
+- **`Command + Z`**: Undo the last action, restoring elements to their previous state.
 
 ---
 
 ## **3. Delete Operations**
 
 ### 3.1 **Delete ER Lines and Rectangles**
-- **Delete Key**: Select any ER line or rectangle, then press the Delete key to remove the selected item.
+- **`Delete Key`**: Select any ER line or rectangle, then press the Delete key to remove the selected item.
 
 ### 3.2 **Delete Tables via Right-Click Menu**
 - **Right-Click Table**: Right-click (or double-tap with two fingers) on a table to bring up the context menu.
@@ -71,13 +71,13 @@
 
 ## **7. Shortcut Overview**
 
-| Action               | Shortcut          |
-|----------------------|-------------------|
-| **Save Design**      | Command + S       |
-| **Cancel Operation** | ESC               |
-| **Delete Selected**  | Delete            |
-| **Undo**             | Command + Z       |
+| **Action**            | **Shortcut**        |
+|-----------------------|---------------------|
+| **Save Design**       | `Command + S`       |
+| **Cancel Operation**  | `ESC`               |
+| **Delete Selected**   | `Delete`            |
+| **Undo**              | `Command + Z`       |
 
 ---
 
-> **Tip**: For additional information on ER Designer features, please contact our support team. To load demo data, download the `demo.json` file [here](https://github.com/chainray01/er-designer-support/blob/main/demo.json).
+> **💡 Tip**: For additional information on ER Designer features, please contact our support team. To load demo data, download the `demo.json` file [here](https://github.com/chainray01/er-designer-support/blob/main/demo.json).
