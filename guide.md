@@ -46,7 +46,7 @@
 - **Click Toolbar Button**: In the toolbar, click the "Add Table" button to add a new table to the canvas.
 
 ### 5.2 **Draw Connections**
-- **Draw Connection**: With two or more tables on the canvas, click the "Draw Connection" button. Click the first table to start a line, then click the second table to complete the connection.
+- **Draw Connection**: With two or more tables on the canvas, click the "Draw Connection" button. Click the first table to start a line, then click the second table to complete the connection.ESC to quit Draw logic
 
 ### 5.3 **Draw Rectangle**
 - **Draw Rectangle**: Click the "Draw Rectangle" button. Click on the canvas to set the starting point, then drag the cursor to draw the rectangle.
