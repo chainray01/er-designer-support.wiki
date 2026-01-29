@@ -42,4 +42,4 @@
 - 双指滚动浏览大型图表
 - 下载示例数据：[点击这里](https://github.com/chainray01/er-designer-support/blob/main/demo.json)
 
-需要帮助？请随时联系我们的支持团队！
+需要帮助？请随时提交issue联系我们的支持团队！
